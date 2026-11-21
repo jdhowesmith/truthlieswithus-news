@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-20",
+  "label": "Friday, Nov. 20",
+  "checked": "2026-11-21T07:40:00-07:00",
+  "verifiedWith": [
+    "NHL.com scores (api-web.nhle.com)",
+    "NFL.com schedule"
+  ],
+  "leagues": [
+    {
+      "league": "NFL",
+      "note": "No NFL games Friday, Nov. 20. Week 11 continues Sunday.",
+      "games": []
+    },
+    {
+      "league": "NHL",
+      "note": "No NHL games Friday, Nov. 20 (NHL.com schedule lists zero games). The Oilers play at Carolina today at 11 a.m. B.C. time.",
+      "games": []
+    }
+  ]
+}

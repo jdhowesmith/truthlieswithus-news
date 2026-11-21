@@ -1,0 +1,855 @@
+{
+ "date": "2026-11-21",
+ "title": "Today on X",
+ "account": "truthlieswithus",
+ "windowLabel": "About midnight to 7 a.m. Saturday, Nov. 21, B.C. time, plus targeted checks of the past 24 hours",
+ "checked": "2026-11-21T07:42-07:00",
+ "checkedLabel": "7:42 a.m. B.C. time, Saturday, Nov. 21, 2026",
+ "method": "Built from the News & Events brief's X summary, then each post was re-read on X this morning to confirm the wording and counts. Counts may have changed since. The brief read about 200 of the most recent timeline posts and sorted them by engagement; it was not a full page-through of all 24 hours. Completed NHL trade: Vancouver sent Max Sasson to the Rangers for a 2029 fourth-round pick. No new Oilers trade talk from Friedman, LeBrun or Seravalli.",
+ "followingTotal": 506,
+ "timelinePosts": 200,
+ "trendsNote": "X’s worldwide list often reflects the most active regions at this hour, which is why it may look different from the Canada and U.S. lists.",
+ "trends": {
+  "canada": [
+   {
+    "name": "Fulham",
+    "url": "https://x.com/search?q=Fulham"
+   },
+   {
+    "name": "Lucia",
+    "url": "https://x.com/search?q=Lucia"
+   },
+   {
+    "name": "GTA 6",
+    "url": "https://x.com/search?q=GTA%206"
+   },
+   {
+    "name": "Putin",
+    "url": "https://x.com/search?q=Putin"
+   },
+   {
+    "name": "Maresca",
+    "url": "https://x.com/search?q=Maresca"
+   },
+   {
+    "name": "Haaland",
+    "url": "https://x.com/search?q=Haaland"
+   },
+   {
+    "name": "GTA VI",
+    "url": "https://x.com/search?q=GTA%20VI"
+   },
+   {
+    "name": "Allen Graves",
+    "url": "https://x.com/search?q=Allen%20Graves"
+   },
+   {
+    "name": "Caturday",
+    "url": "https://x.com/search?q=Caturday"
+   },
+   {
+    "name": "Good Saturday",
+    "url": "https://x.com/search?q=Good%20Saturday"
+   }
+  ],
+  "us": [
+   {
+    "name": "Good Saturday",
+    "url": "https://x.com/search?q=Good%20Saturday"
+   },
+   {
+    "name": "Fulham",
+    "url": "https://x.com/search?q=Fulham"
+   },
+   {
+    "name": "Sinaloa",
+    "url": "https://x.com/search?q=Sinaloa"
+   },
+   {
+    "name": "GAME DAY",
+    "url": "https://x.com/search?q=GAME%20DAY"
+   },
+   {
+    "name": "Maresca",
+    "url": "https://x.com/search?q=Maresca"
+   },
+   {
+    "name": "#SaturdayVibes",
+    "url": "https://x.com/search?q=%23SaturdayVibes"
+   },
+   {
+    "name": "Caturday",
+    "url": "https://x.com/search?q=Caturday"
+   },
+   {
+    "name": "La Mansión VIP",
+    "url": "https://x.com/search?q=La%20Mansi%C3%B3n%20VIP"
+   },
+   {
+    "name": "Haaland",
+    "url": "https://x.com/search?q=Haaland"
+   },
+   {
+    "name": "Man City",
+    "url": "https://x.com/search?q=Man%20City"
+   }
+  ],
+  "worldwide": [
+   {
+    "name": "#SixTONESANN",
+    "url": "https://x.com/search?q=%23SixTONESANN"
+   },
+   {
+    "name": "#BOYCOTTPBB",
+    "url": "https://x.com/search?q=%23BOYCOTTPBB"
+   },
+   {
+    "name": "#ジャンオニ",
+    "url": "https://x.com/search?q=%23%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%AA%E3%83%8B"
+   },
+   {
+    "name": "#CANCELPBB",
+    "url": "https://x.com/search?q=%23CANCELPBB"
+   },
+   {
+    "name": "#เขมจิราตลอดกาลตอนจบ",
+    "url": "https://x.com/search?q=%23%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%88%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%95%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%88%E0%B8%9A"
+   },
+   {
+    "name": "KHEMJIRA FOREVER FINAL EP",
+    "url": "https://x.com/search?q=KHEMJIRA%20FOREVER%20FINAL%20EP"
+   },
+   {
+    "name": "Fulham",
+    "url": "https://x.com/search?q=Fulham"
+   },
+   {
+    "name": "Maresca",
+    "url": "https://x.com/search?q=Maresca"
+   },
+   {
+    "name": "PIL SERIES EP11",
+    "url": "https://x.com/search?q=PIL%20SERIES%20EP11"
+   },
+   {
+    "name": "Manchester City",
+    "url": "https://x.com/search?q=Manchester%20City"
+   }
+  ]
+ },
+ "themes": [
+  {
+   "id": "chapo-isidro",
+   "title": "'El Chapo Isidro' captured in Mexico",
+   "summary": "@bennyjohnson posted that \"an FBI’s Most Wanted cartel leader ‘Chapo Isidro’ was CAPTURED in a Mexican military operation.\" AP, Fox News and the BBC confirm the arrest of Fausto Isidro Meza Flores in Guasave, Sinaloa, Friday night.",
+   "whyItMatters": "Sinaloa was trending in the U.S. this morning. The post's framing crediting Trump is the account's opinion; Mexico says U.S. intelligence helped.",
+   "flags": [
+    {
+     "label": "Confirmed",
+     "kind": "confirmed",
+     "note": "Mexican forces captured Meza Flores Friday; the U.S. is seeking extradition.",
+     "source": {
+      "title": "AP: Mexico captures 'El Chapo Isidro'",
+      "url": "https://apnews.com/article/mexico-cartels-el-chapo-isidro-sinaloa-violence-7301b67a1b1b974bc6bd20c9d030ce07"
+     }
+    }
+   ],
+   "related": [
+    {
+     "title": "Mexico captures 'El Chapo Isidro'",
+     "slug": "chapo-isidro-captured-sinaloa"
+    }
+   ],
+   "posts": [
+    {
+     "id": "2124141204795490587",
+     "username": "bennyjohnson",
+     "name": "Benny Johnson",
+     "url": "https://x.com/bennyjohnson/status/2124141204795490587",
+     "excerpt": "Last night, an FBI’s Most Wanted cartel leader ‘Chapo Isidro’ was CAPTURED in a Mexican military operation",
+     "createdAt": "2026-11-21T14:01:42.000Z",
+     "likes": 804,
+     "reposts": 161,
+     "replies": 31,
+     "quotes": 6,
+     "engagement": 1002
+    }
+   ]
+  },
+  {
+   "id": "fbi-ncic",
+   "title": "FBI crime database breach",
+   "summary": "@DailyLoud posted: \"FBI hacked again in cyberattack targeting its nationwide crime database, CNN reports.\" NBC News and the NY Post confirm the FBI is investigating an apparent breach of the National Crime Information Center.",
+   "whyItMatters": "What was taken hasn't been disclosed.",
+   "flags": [
+    {
+     "label": "Confirmed",
+     "kind": "confirmed",
+     "note": "The FBI is investigating; it hasn't said who was responsible or what data was taken.",
+     "source": {
+      "title": "NBC News: FBI investigating potential breach",
+      "url": "https://www.nbcnews.com/politics/justice-department/fbi-investigating-potential-breach-crime-database-rcna610536"
+     }
+    }
+   ],
+   "related": [
+    {
+     "title": "FBI investigating apparent breach of its national crime database",
+     "slug": "fbi-ncic-crime-database-breach"
+    }
+   ],
+   "posts": [
+    {
+     "id": "2124111923599839284",
+     "username": "DailyLoud",
+     "name": "Daily Loud",
+     "url": "https://x.com/DailyLoud/status/2124111923599839284",
+     "excerpt": "FBI hacked again in cyberattack targeting its nationwide crime database, CNN reports.",
+     "createdAt": "2026-11-21T12:05:21.000Z",
+     "likes": 939,
+     "reposts": 92,
+     "replies": 29,
+     "quotes": 16,
+     "engagement": 1076
+    }
+   ]
+  },
+  {
+   "id": "cocoa-flood",
+   "title": "Airboat rescues in Cocoa, Florida",
+   "summary": "@tropicalupdate posted video of an airboat rescue with Florida FWC, saying the Cocoa flooding \"was as worse as any hurricane.\" CBS News confirms record flooding on the St. Johns River and more than 100 rescues in Brevard County.",
+   "whyItMatters": "Lee County and the Gulf coast are not affected.",
+   "flags": [
+    {
+     "label": "Confirmed",
+     "kind": "confirmed",
+     "note": "The St. Johns River at Cocoa broke its 1953 record.",
+     "source": {
+      "title": "CBS News: Florida flooding in Brevard County",
+      "url": "https://www.cbsnews.com/news/florida-flooding-rain-brevard-county/"
+     }
+    }
+   ],
+   "related": [
+    {
+     "title": "St. Johns River sets record as flooding forces 100-plus rescues",
+     "slug": "florida-east-coast-record-flooding"
+    }
+   ],
+   "posts": [
+    {
+     "id": "2124113809769898025",
+     "username": "tropicalupdate",
+     "name": "Mike's Weather Page",
+     "url": "https://x.com/tropicalupdate/status/2124113809769898025",
+     "excerpt": "The flooding in Cocoa, Florida was as worse as any hurricane. Helped the Florida FWC @MyFWC with a airboat water rescue here.",
+     "createdAt": "2026-11-21T12:12:51.000Z",
+     "likes": 452,
+     "reposts": 65,
+     "replies": 14,
+     "quotes": 5,
+     "engagement": 536
+    }
+   ]
+  },
+  {
+   "id": "bigfoot",
+   "title": "The government's Bigfoot files",
+   "summary": "@TheChiefNerd and @ElectionWiz posted that the government released its Bigfoot/Sasquatch files. The U.S. Forest Service did post the records in its FOIA reading room, including a 1982 report on tracks in Washington's Umatilla National Forest.",
+   "whyItMatters": "The posts quote the line that faking the tracks would have taken \"a great deal of trouble\" but leave out that a Border Patrol tracker on the investigation concluded the prints were a clever hoax, KING 5 reports.",
+   "flags": [
+    {
+     "label": "True, with a catch",
+     "kind": "partial",
+     "note": "The records are out; the investigation's tracker concluded the prints were a hoax.",
+     "source": {
+      "title": "KING 5: Forest Service releases 1982 Bigfoot records",
+      "url": "https://www.king5.com/article/news/local/us-forest-service-releases-records-1982-bigfoot-tracks-found-mill-creek-watershed/281-5501a7db-dab8-4313-b25f-265937d1d9be"
+     }
+    }
+   ],
+   "related": [],
+   "posts": [
+    {
+     "id": "2124113863163478139",
+     "username": "TheChiefNerd",
+     "name": "Chief Nerd",
+     "url": "https://x.com/TheChiefNerd/status/2124113863163478139",
+     "excerpt": "🚨 The Trump Administration Quietly Releases the Bigfoot/Sasquatch Files",
+     "createdAt": "2026-11-21T12:13:03.000Z",
+     "likes": 125,
+     "reposts": 29,
+     "replies": 10,
+     "quotes": 4,
+     "engagement": 168
+    },
+    {
+     "id": "2124115191713689753",
+     "username": "ElectionWiz",
+     "name": "Election Wizard",
+     "url": "https://x.com/ElectionWiz/status/2124115191713689753",
+     "excerpt": "🚨The government's Bigfoot files are out.",
+     "createdAt": "2026-11-21T12:18:20.000Z",
+     "likes": 125,
+     "reposts": 14,
+     "replies": 12,
+     "quotes": 1,
+     "engagement": 152
+    }
+   ]
+  },
+  {
+   "id": "texas-vote",
+   "title": "Claim Texas's election was rigged",
+   "summary": "@TrumpDailyPosts posted: \"There is absolutely no way that ruby red Texas flipped blue overnight. This smells so much like Brazil and Venezuela.\" AP and the Texas Tribune reported that Democrats won every statewide office in Texas and the state House on Nov. 3.",
+   "whyItMatters": "The post offers no evidence of fraud.",
+   "flags": [
+    {
+     "label": "No evidence offered",
+     "kind": "disputed",
+     "note": "No evidence of fraud has been presented; results were reported by AP and the Texas Tribune.",
+     "source": {
+      "title": "AP: Texas election results",
+      "url": "https://apnews.com/article/texas-democrats-republicans-talarico-hinojosa-6e285484736b5116629a3b6e37e1dda5"
+     }
+    }
+   ],
+   "related": [],
+   "posts": [
+    {
+     "id": "2124113596703502370",
+     "username": "TrumpDailyPosts",
+     "name": "Commentary Trump Daily Posts",
+     "url": "https://x.com/TrumpDailyPosts/status/2124113596703502370",
+     "excerpt": "There is absolutely no way that ruby red Texas flipped blue overnight. This smells so much like Brazil and  Venezuela",
+     "createdAt": "2026-11-21T12:12:00.000Z",
+     "likes": 848,
+     "reposts": 195,
+     "replies": 53,
+     "quotes": 3,
+     "engagement": 1099
+    }
+   ]
+  },
+  {
+   "id": "andy-lee",
+   "title": "Andy Lee: 'Buy Canadian' loophole and Claire Rattée",
+   "summary": "@RealAndyLeeShow reposted a Blacklock's Reporter story that fully foreign-owned firms with Canadian branches, like Bank of China, can get the bid bonus under the federal \"Buy Canadian\" procurement policy, and a post noting Claire Rattée went from addiction and homelessness to being sworn in as B.C.'s deputy premier.",
+   "whyItMatters": "The federal policy does define a Canadian supplier by place of business, tax registration and staff, not ownership. Blacklock's is the only outlet reporting the loophole so far. Rattée's appointment is confirmed.",
+   "flags": [
+    {
+     "label": "Confirmed",
+     "kind": "confirmed",
+     "note": "Policy wording matches the Blacklock's report; Rattée was sworn in Friday.",
+     "source": {
+      "title": "Government of Canada: Buy Canadian policy",
+      "url": "https://canadabuys.canada.ca/en/buy-canadian-policy/policy-prioritizing-canadian-suppliers-and-canadian-content-strategic-federal-procurements"
+     }
+    }
+   ],
+   "related": [],
+   "posts": [
+    {
+     "id": "2123795826871070947",
+     "username": "RealAndyLeeShow",
+     "name": "Andy Lee",
+     "url": "https://x.com/RealAndyLeeShow/status/2123795826871070947",
+     "excerpt": "RT @mindingottawa: 100% foreign owned firms like Bank of China qualify for bid bonusing under \"Buy Canadian\" program, records show.",
+     "createdAt": "2026-11-20T15:09:18.000Z",
+     "likes": 0,
+     "reposts": 119,
+     "replies": 0,
+     "quotes": 0,
+     "engagement": 119
+    },
+    {
+     "id": "2123894589295882718",
+     "username": "RealAndyLeeShow",
+     "name": "Andy Lee",
+     "url": "https://x.com/RealAndyLeeShow/status/2123894589295882718",
+     "excerpt": "RT @Anthony__Koch: A few short years ago, @ClaireRattee was living on the street and suffering from severe addiction. Today, she got sworn…",
+     "createdAt": "2026-11-20T21:41:44.000Z",
+     "likes": 0,
+     "reposts": 88,
+     "replies": 0,
+     "quotes": 0,
+     "engagement": 88
+    }
+   ]
+  }
+ ],
+ "mostEngaged": [
+  {
+   "id": "2124113596703502370",
+   "username": "TrumpDailyPosts",
+   "name": "Commentary Trump Daily Posts",
+   "url": "https://x.com/TrumpDailyPosts/status/2124113596703502370",
+   "excerpt": "There is absolutely no way that ruby red Texas flipped blue overnight. This smells so much like Brazil and  Venezuela",
+   "createdAt": "2026-11-21T12:12:00.000Z",
+   "likes": 848,
+   "reposts": 195,
+   "replies": 53,
+   "quotes": 3,
+   "engagement": 1099
+  },
+  {
+   "id": "2124111923599839284",
+   "username": "DailyLoud",
+   "name": "Daily Loud",
+   "url": "https://x.com/DailyLoud/status/2124111923599839284",
+   "excerpt": "FBI hacked again in cyberattack targeting its nationwide crime database, CNN reports.",
+   "createdAt": "2026-11-21T12:05:21.000Z",
+   "likes": 939,
+   "reposts": 92,
+   "replies": 29,
+   "quotes": 16,
+   "engagement": 1076
+  },
+  {
+   "id": "2124141204795490587",
+   "username": "bennyjohnson",
+   "name": "Benny Johnson",
+   "url": "https://x.com/bennyjohnson/status/2124141204795490587",
+   "excerpt": "Last night, an FBI’s Most Wanted cartel leader ‘Chapo Isidro’ was CAPTURED in a Mexican military operation",
+   "createdAt": "2026-11-21T14:01:42.000Z",
+   "likes": 804,
+   "reposts": 161,
+   "replies": 31,
+   "quotes": 6,
+   "engagement": 1002
+  },
+  {
+   "id": "2124113809769898025",
+   "username": "tropicalupdate",
+   "name": "Mike's Weather Page",
+   "url": "https://x.com/tropicalupdate/status/2124113809769898025",
+   "excerpt": "The flooding in Cocoa, Florida was as worse as any hurricane. Helped the Florida FWC @MyFWC with a airboat water rescue here.",
+   "createdAt": "2026-11-21T12:12:51.000Z",
+   "likes": 452,
+   "reposts": 65,
+   "replies": 14,
+   "quotes": 5,
+   "engagement": 536
+  },
+  {
+   "id": "2124113863163478139",
+   "username": "TheChiefNerd",
+   "name": "Chief Nerd",
+   "url": "https://x.com/TheChiefNerd/status/2124113863163478139",
+   "excerpt": "🚨 The Trump Administration Quietly Releases the Bigfoot/Sasquatch Files",
+   "createdAt": "2026-11-21T12:13:03.000Z",
+   "likes": 125,
+   "reposts": 29,
+   "replies": 10,
+   "quotes": 4,
+   "engagement": 168
+  },
+  {
+   "id": "2124115191713689753",
+   "username": "ElectionWiz",
+   "name": "Election Wizard",
+   "url": "https://x.com/ElectionWiz/status/2124115191713689753",
+   "excerpt": "🚨The government's Bigfoot files are out.",
+   "createdAt": "2026-11-21T12:18:20.000Z",
+   "likes": 125,
+   "reposts": 14,
+   "replies": 12,
+   "quotes": 1,
+   "engagement": 152
+  },
+  {
+   "id": "2123795826871070947",
+   "username": "RealAndyLeeShow",
+   "name": "Andy Lee",
+   "url": "https://x.com/RealAndyLeeShow/status/2123795826871070947",
+   "excerpt": "RT @mindingottawa: 100% foreign owned firms like Bank of China qualify for bid bonusing under \"Buy Canadian\" program, records show.",
+   "createdAt": "2026-11-20T15:09:18.000Z",
+   "likes": 0,
+   "reposts": 119,
+   "replies": 0,
+   "quotes": 0,
+   "engagement": 119
+  },
+  {
+   "id": "2123894589295882718",
+   "username": "RealAndyLeeShow",
+   "name": "Andy Lee",
+   "url": "https://x.com/RealAndyLeeShow/status/2123894589295882718",
+   "excerpt": "RT @Anthony__Koch: A few short years ago, @ClaireRattee was living on the street and suffering from severe addiction. Today, she got sworn…",
+   "createdAt": "2026-11-20T21:41:44.000Z",
+   "likes": 0,
+   "reposts": 88,
+   "replies": 0,
+   "quotes": 0,
+   "engagement": 88
+  }
+ ],
+ "mostEngagedNote": "Ranked by likes, reposts, replies and quotes among the posts featured above, using counts checked this morning. We list at most two posts per account. A place on this list reflects engagement, not accuracy.",
+ "following": {
+  "total": 506,
+  "categories": [
+   {
+    "id": "news",
+    "name": "News",
+    "count": 54,
+    "accounts": [
+     {
+      "username": "DailyLoud",
+      "name": "Daily Loud"
+     },
+     {
+      "username": "wikileaks",
+      "name": "WikiLeaks"
+     },
+     {
+      "username": "Snowden",
+      "name": "Edward Snowden"
+     },
+     {
+      "username": "IngrahamAngle",
+      "name": "Laura Ingraham"
+     },
+     {
+      "username": "JamesOKeefeIII",
+      "name": "James O'Keefe"
+     },
+     {
+      "username": "BreitbartNews",
+      "name": "Breitbart News"
+     },
+     {
+      "username": "LauraLoomer",
+      "name": "Laura Loomer"
+     },
+     {
+      "username": "MrAndyNgo",
+      "name": "Andy Ngo"
+     }
+    ]
+   },
+   {
+    "id": "politics",
+    "name": "Politics & government",
+    "count": 63,
+    "accounts": [
+     {
+      "username": "realDonaldTrump",
+      "name": "Donald J. Trump"
+     },
+     {
+      "username": "POTUS45",
+      "name": "President Trump 45 Archived"
+     },
+     {
+      "username": "WhiteHouse45",
+      "name": "The White House 45 Archived"
+     },
+     {
+      "username": "DonaldJTrumpJr",
+      "name": "Donald Trump Jr."
+     },
+     {
+      "username": "FLOTUS45",
+      "name": "Melania Trump 45 Archived"
+     },
+     {
+      "username": "IvankaTrump",
+      "name": "Ivanka Trump"
+     },
+     {
+      "username": "tedcruz",
+      "name": "Ted Cruz"
+     },
+     {
+      "username": "Jim_Jordan",
+      "name": "Rep. Jim Jordan"
+     }
+    ]
+   },
+   {
+    "id": "canada",
+    "name": "Canada",
+    "count": 20,
+    "accounts": [
+     {
+      "username": "CanadianPM",
+      "name": "Prime Minister of Canada"
+     },
+     {
+      "username": "RebelNewsOnline",
+      "name": "Rebel News"
+     },
+     {
+      "username": "ezralevant",
+      "name": "Ezra Levant 🍁🚛"
+     },
+     {
+      "username": "junonewscom",
+      "name": "Juno News"
+     },
+     {
+      "username": "SheilaGunnReid",
+      "name": "Sheila Gunn Reid"
+     },
+     {
+      "username": "RealAndyLeeShow",
+      "name": "Andy Lee"
+     },
+     {
+      "username": "ThevoiceAlexa",
+      "name": "Alexandra Lavoie"
+     },
+     {
+      "username": "LeslynLewis",
+      "name": "Dr. Leslyn Lewis"
+     }
+    ]
+   },
+   {
+    "id": "sports",
+    "name": "Sports",
+    "count": 15,
+    "accounts": [
+     {
+      "username": "SHAQ",
+      "name": "SHAQ"
+     },
+     {
+      "username": "TheNotoriousMMA",
+      "name": "Conor McGregor"
+     },
+     {
+      "username": "TomBrady",
+      "name": "Tom Brady"
+     },
+     {
+      "username": "DjokerNole",
+      "name": "Novak Djokovic"
+     },
+     {
+      "username": "TigerWoods",
+      "name": "Tiger Woods"
+     },
+     {
+      "username": "MikeTyson",
+      "name": "Mike Tyson"
+     },
+     {
+      "username": "DanicaPatrick",
+      "name": "Danica Patrick"
+     },
+     {
+      "username": "SStricklandMMA",
+      "name": "Sean Strickland"
+     }
+    ]
+   },
+   {
+    "id": "commentary",
+    "name": "Commentary",
+    "count": 72,
+    "accounts": [
+     {
+      "username": "charliekirk11",
+      "name": "Charlie Kirk"
+     },
+     {
+      "username": "libsoftiktok",
+      "name": "Libs of TikTok"
+     },
+     {
+      "username": "bennyjohnson",
+      "name": "Benny Johnson"
+     },
+     {
+      "username": "catturd2",
+      "name": "Catturd ™"
+     },
+     {
+      "username": "JesseBWatters",
+      "name": "Jesse Watters"
+     },
+     {
+      "username": "ClownWorld",
+      "name": "Clown World ™ 🤡"
+     },
+     {
+      "username": "greggutfeld",
+      "name": "GregGutfeld"
+     },
+     {
+      "username": "TrumpDailyPosts",
+      "name": "Commentary Trump Daily Posts"
+     }
+    ]
+   },
+   {
+    "id": "entertainment",
+    "name": "Entertainment & culture",
+    "count": 26,
+    "accounts": [
+     {
+      "username": "MrBeast",
+      "name": "MrBeast"
+     },
+     {
+      "username": "NICKIMINAJ",
+      "name": "Nicki Minaj"
+     },
+     {
+      "username": "joerogan",
+      "name": "Joe Rogan"
+     },
+     {
+      "username": "rickygervais",
+      "name": "Ricky Gervais"
+     },
+     {
+      "username": "jk_rowling",
+      "name": "J.K. Rowling"
+     },
+     {
+      "username": "50cent",
+      "name": "50cent"
+     },
+     {
+      "username": "rustyrockets",
+      "name": "Russell Brand"
+     },
+     {
+      "username": "RealJamesWoods",
+      "name": "James Woods"
+     }
+    ]
+   },
+   {
+    "id": "business",
+    "name": "Business & markets",
+    "count": 8,
+    "accounts": [
+     {
+      "username": "cvpayne",
+      "name": "Charles V Payne"
+     },
+     {
+      "username": "KimStrassel",
+      "name": "Kimberley Strassel"
+     },
+     {
+      "username": "RogerBernards",
+      "name": "🇺🇸Roger Bernards🍊"
+     },
+     {
+      "username": "MelissaLMRogers",
+      "name": "Melissa 🇨🇦"
+     },
+     {
+      "username": "nunchuk_io",
+      "name": "nunchuk_io"
+     },
+     {
+      "username": "newton_crypto",
+      "name": "Newton"
+     },
+     {
+      "username": "ErosVilleneuve",
+      "name": "TheRealDavid"
+     },
+     {
+      "username": "Caro_line1112",
+      "name": "Caroline 🇪🇺"
+     }
+    ]
+   },
+   {
+    "id": "tech",
+    "name": "Science & tech",
+    "count": 3,
+    "accounts": [
+     {
+      "username": "elonmusk",
+      "name": "Elon Musk"
+     },
+     {
+      "username": "neuralink",
+      "name": "Neuralink"
+     },
+     {
+      "username": "CommunityNotes",
+      "name": "Community Notes"
+     }
+    ]
+   },
+   {
+    "id": "local",
+    "name": "Local, weather & travel",
+    "count": 6,
+    "accounts": [
+     {
+      "username": "DriveBC",
+      "name": "DriveBC"
+     },
+     {
+      "username": "EmergencyInfoBC",
+      "name": "EmergencyInfoBC"
+     },
+     {
+      "username": "tropicalupdate",
+      "name": "Mike's Weather Page"
+     },
+     {
+      "username": "AimRoads",
+      "name": "AIMRoads"
+     },
+     {
+      "username": "ppcnos",
+      "name": "Peoples Party of Canada North Okanagan Shuswap"
+     },
+     {
+      "username": "Shuswapland",
+      "name": "David L. Williams"
+     }
+    ]
+   },
+   {
+    "id": "other",
+    "name": "People & other accounts",
+    "count": 238,
+    "accounts": [
+     {
+      "username": "P_McCulloughMD",
+      "name": "Peter A. McCullough, MD, MPH®"
+     },
+     {
+      "username": "KatTimpf",
+      "name": "Kat Timpf"
+     },
+     {
+      "username": "adamcarolla",
+      "name": "Adam Carolla"
+     },
+     {
+      "username": "karolineleavitt",
+      "name": "Karoline Leavitt"
+     },
+     {
+      "username": "lindseyvonn",
+      "name": "lindsey vonn"
+     },
+     {
+      "username": "ScottBaio",
+      "name": "Scott Baio"
+     },
+     {
+      "username": "drsimonegold",
+      "name": "Dr. Simone Gold"
+     },
+     {
+      "username": "robbystarbuck",
+      "name": "Robby Starbuck"
+     }
+    ]
+   }
+  ]
+ }
+}

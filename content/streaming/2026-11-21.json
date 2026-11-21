@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-21",
+  "title": "What's streaming this week",
+  "canadaNote": "In Canada, HBO Max and Peacock titles usually stream on Crave, and Hulu originals usually go to Disney+. Where a Canadian release isn't confirmed, we say so.",
+  "outToday": [
+    {
+      "title": "Miraculous: Tales of Ladybug & Cat Noir",
+      "type": "Series, season 7 premiere",
+      "service": "Disney+",
+      "availability": "Disney+.",
+      "date": "Sat Nov 21",
+      "summary": "The animated superhero series returns, with Paris teens Marinette and Adrien back in their secret identities as Ladybug and Cat Noir.",
+      "url": "https://decider.com/2026/11/20/new-shows-movies-to-watch-this-weekend-the-altruists-on-netflix-more/"
+    },
+    {
+      "title": "Alien: Romulus",
+      "type": "Film (2024)",
+      "service": "Peacock",
+      "availability": "Peacock in the U.S. In Canada, check Crave or Disney+.",
+      "date": "Sat Nov 21",
+      "summary": "Young space colonists scavenging a derelict station run into the deadliest life form in the universe.",
+      "url": "https://decider.com/2026/11/20/new-shows-movies-to-watch-this-weekend-the-altruists-on-netflix-more/"
+    },
+    {
+      "title": "Marry Christmas",
+      "type": "Holiday film",
+      "service": "Netflix",
+      "availability": "U.S. listing; Canadian availability not confirmed.",
+      "date": "Sat Nov 21",
+      "summary": "A holiday film new to Netflix today.",
+      "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+    },
+    {
+      "title": "Mistletoe Mixup",
+      "type": "Holiday film",
+      "service": "Netflix",
+      "availability": "U.S. listing; Canadian availability not confirmed.",
+      "date": "Sat Nov 21",
+      "summary": "A holiday film new to Netflix today.",
+      "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+    },
+    {
+      "title": "The Family Holiday",
+      "type": "Holiday film",
+      "service": "Netflix",
+      "availability": "U.S. listing; Canadian availability not confirmed.",
+      "date": "Sat Nov 21",
+      "summary": "A holiday film new to Netflix today.",
+      "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+    }
+  ],
+  "recent": [
+    {
+      "title": "The Traitors Australia",
+      "type": "Series, season 3 (all episodes)",
+      "service": "Peacock",
+      "availability": "Peacock in the U.S.; Crave in Canada, timing not confirmed.",
+      "date": "Fri Nov 20",
+      "summary": "The reality game of deception, where hidden 'traitors' try to eliminate the 'faithful,' returns with a new Australian cast.",
+      "url": "https://decider.com/2026/11/20/new-shows-movies-to-watch-this-weekend-the-altruists-on-netflix-more/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Decider: New shows and movies to watch this weekend",
+      "url": "https://decider.com/2026/11/20/new-shows-movies-to-watch-this-weekend-the-altruists-on-netflix-more/"
+    },
+    {
+      "title": "Netflix Tudum: New on Netflix",
+      "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+    }
+  ],
+  "charts": {
+    "name": "Netflix Top 10",
+    "week": "Nov. 9–15, 2026 (latest week Netflix has published)",
+    "url": "https://www.netflix.com/tudum/top10",
+    "lists": [
+      {
+        "label": "Canada: TV",
+        "items": [
+          "Taken: Natalee Holloway (Season 1)",
+          "Black Doves (Season 2)",
+          "The Body (Season 1)"
+        ]
+      },
+      {
+        "label": "Canada: Films",
+        "items": [
+          "The Christmas Switch",
+          "A Dog's Perfect Christmas",
+          "Heartland"
+        ]
+      },
+      {
+        "label": "Global: English TV (views)",
+        "items": [
+          "Taken: Natalee Holloway (7.2M)",
+          "Black Doves S2 (6.6M)",
+          "The Body (5.1M)"
+        ]
+      },
+      {
+        "label": "Global: English films (views)",
+        "items": [
+          "Heartland (7.3M)",
+          "A Dog's Perfect Christmas (7.2M)",
+          "The Gospel of Christmas (6.1M)"
+        ]
+      }
+    ]
+  }
+}

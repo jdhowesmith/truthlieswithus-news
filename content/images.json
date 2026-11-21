@@ -555,5 +555,59 @@
     "credit": "Ermell, Wikimedia Commons",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:NewYork_Times_building_1140917.jpg",
     "license": "CC BY-SA 4.0"
+  },
+  "florida-flooding-2026-11-20": {
+    "src": "/images/2026/11/florida-flooding-2026-11-20.jpg",
+    "alt": "A stop sign in a flooded street in Cocoa, Florida",
+    "credit": "Cyndy Paulin via AP / CBS News",
+    "creditUrl": "https://www.cbsnews.com/news/florida-flooding-rain-brevard-county/",
+    "license": "News photo, used with credit",
+    "width": 1200,
+    "height": 630
+  },
+  "oilers-practice-raleigh-2026-11-20": {
+    "src": "/images/2026/11/oilers-practice-raleigh-2026-11-20.jpg",
+    "alt": "Leon Draisaitl carries the puck against Carolina",
+    "credit": "Oilers.com / NHL.com",
+    "creditUrl": "https://www.nhl.com/oilers/news/pre-game-report-oilers-at-hurricanes-11-21-26",
+    "license": "League photo, used with credit",
+    "width": 1280,
+    "height": 720
+  },
+  "a-lim-kim-cme-r2-2026-11-20": {
+    "src": "/images/2026/11/a-lim-kim-cme-r2-2026-11-20.jpg",
+    "alt": "A Lim Kim at the CME Group Tour Championship",
+    "credit": "LPGA/Getty Images via Golf Today",
+    "creditUrl": "https://golftoday.co.uk/cme-group-tour-championship-2026-r2-a-lim-kim-surges-into-lead/",
+    "license": "Tour photo, used with credit",
+    "width": 960,
+    "height": 540
+  },
+  "fbi-hq": {
+    "src": "/images/2026/11/fbi-hq.jpg",
+    "width": 400,
+    "height": 247,
+    "alt": "The J. Edgar Hoover Building, FBI headquarters, in Washington",
+    "credit": "FBI, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:J._Edgar_Hoover_Building_0f184ad7-6623-4d39-8739-c5929cad2daf.jpg",
+    "license": "Public domain"
+  },
+  "palisades-fire": {
+    "src": "/images/2026/11/palisades-fire.jpg",
+    "width": 1280,
+    "height": 720,
+    "alt": "The Palisades Fire burning in Pacific Palisades, January 2025",
+    "credit": "Christopher Rosario, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Palisades_fire_8955450.jpg",
+    "license": "Public domain"
+  },
+  "guasave-map": {
+    "src": "/images/2026/11/guasave-map.png",
+    "width": 1280,
+    "height": 1148,
+    "alt": "Map showing Guasave municipality in the Mexican state of Sinaloa",
+    "credit": "Battroid, via Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Guasave_en_Sinaloa.svg",
+    "license": "Public domain"
   }
 }
